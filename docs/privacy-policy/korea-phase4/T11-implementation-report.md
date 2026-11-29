@@ -1,5 +1,7 @@
 # WorldCalendar Phase 4 — T11 実装報告・受入残項目
 
+> 2026-11-29追補：韓国でNPAのみ継続（無料・ログイン不要・16歳以上・Analytics新規収集なし）が確定。現在の要件・同意・Android／Playタスク・公開条件は[Phase 2要件一覧](../korea-phase2/T07-compliance-requirements.md)へ統一。過去の広告停止提案・Google回答待ち・追加照会指示は現行方針ではない。回答要旨受領済み、原本未確認、追加照会なし。本文の過去の実装・試験結果は当時の履歴として保持し、今回実装済みと読み替えない。
+
 2026-11-23 JST。調査資料4点を原本として保持し、今回の実装結果を別ファイルへ記録した。**準備可能なコード・ヘルプを実装済み。T11全体は法務・実機・韓国語校正の受入待ちで、完了認定しない。**
 
 Android: `/Volumes/ExtSSD/Projects/WorldCalendar`、候補HEAD `fb61fb5963fce9d61d3ecace24ecb22bb1ef92ec`。Web: `/Volumes/ExtSSD/app/docs-worldcalendar`、HEAD `26e39429ae144c65fa62fcb9b8fd4d1f029b2bc9`。両方とも既存未コミット変更を含むローカル候補。commit・mainへのマージ・配布・公開は行っていない。

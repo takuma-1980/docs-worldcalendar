@@ -1,5 +1,7 @@
 # T05-KR AdMob証拠資料
 
+> 2026-11-29更新：現行方針は[対応要件一覧](T07-compliance-requirements.md)に統一。韓国でもNPAのみ継続、無料・ログイン不要・16歳以上・Analytics新規収集なし。広告停止案は不採用。本文の過去の比較・照会待ち・停止提案は調査履歴であり、現在の作業指示ではない。Google回答要旨は[受領後評価](T05-KR-google-response-assessment.md)を参照し、追加問い合わせは行わない。必要な告知・同意・公開条件は省略しない。
+
 確認日：2026-11-23（JST）。内部検討用。公開資料の一般仕様、ローカル実装、過去の開発者回答、未確認の実処理を区別する。本書は分類の証拠であり、韓国での広告配信の適法性を確定する法律意見ではない。
 
 関連：[条件付き判断](T05-KR-admob-decision.md)／[Googleへの日英照会案](T05-KR-admob-google-questions.md)／[Phase 2調査](T05-KR-research.md)。Googleへの送信・契約受諾・Console変更・Android変更は行っていない。

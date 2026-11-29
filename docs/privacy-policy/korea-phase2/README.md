@@ -1,5 +1,7 @@
 # WorldCalendar 韓国公開 Phase 2 調査結果
 
+> 2026-11-29更新：現行方針は[対応要件一覧](T07-compliance-requirements.md)に統一。韓国でもNPAのみ継続、無料・ログイン不要・16歳以上・Analytics新規収集なし。広告停止案は不採用。本文の過去の比較・照会待ち・停止提案は調査履歴であり、現在の作業指示ではない。Google回答要旨は[受領後評価](T05-KR-google-response-assessment.md)を参照し、追加問い合わせは行わない。必要な告知・同意・公開条件は省略しない。
+
 調査日：2026-11-22（JST）。内部検討用。正式な法律意見・公開承認ではない。
 
 ## 1. 結論
@@ -58,3 +60,7 @@
 - [調査対象・ソース証拠・公式出典・未確認事項](evidence-and-sources.md)
 
 既存`fix-privacy-policy`ブランチを維持し、`docs`配下の内部Markdownだけを追加した。`_config.yml`では`docs`を公開出力から除外している。アプリ、SDK、Firebase、Console、問い合わせUI、公開文書には変更していない。公開、マージ、外部メール、契約受諾も実施していない。
+
+## 2026-11-29 NPA継続対応の正本
+
+7成果物の対応表は[T07要件一覧](T07-compliance-requirements.md)。[同意仕様](T07-consent-notice.md)、[Androidタスク](T07-implementation-options.md)、[Playタスク](T07-play-console-tasks.md)、[公開チェックリスト](T07-open-decisions.md)を現在の作業指示として使用する。過去の広告停止案推奨を現行方針として使用しない。

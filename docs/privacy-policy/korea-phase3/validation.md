@@ -40,3 +40,52 @@
 - 内部文案照合：韓国語3草案に満16歳以上、未成年契約と個人情報同意の区別を反映。14歳未満の情報処理義務は残ると明示し、方式Bのチェック・メール本文同意文を維持。対象年齢が未確定という旧記述を対象ファイルから除去。
 
 比較用ハッシュ記録：`/private/tmp/worldcalendar-t06-before.json`と`/private/tmp/worldcalendar-t06-site-before.json`。今回の検証は文書・非公開性・既存サイトの回帰確認。Android実機・広告要求、Google Play／AdMobの現管理画面、法適合性の専門家確認は未実施。保護者同意機能・年齢確認画面も未実装。既存`korea-phase3.zip`は今回更新しておらず、最新の原本は本ディレクトリ内のファイルとする。
+
+## 2026-11-29 NPA継続方針改修の検証
+
+`fix-privacy-policy`。正式な法律意見書ではなく、公開・実装判断用の参考資料。今回の変更は非公開のMarkdownのみ。既存Android・設定・日本語公開文書・韓国語ヘルプを変更しない。
+
+| 検証 | 今回の結果 |
+|---|---|
+| productionビルド | `BUNDLE_PATH=vendor/bundle JEKYLL_ENV=production bundle exec jekyll build --trace` 成功 |
+| 既存韓国草案テスト | `node --test tests/korean-drafts.test.cjs` 3件成功。草案出力なし、問い合わせ送信不可、草案相互リンクを確認 |
+| 内部リンク | `python3 scripts/check_site.py _site` 54ページ・1,727リンク／画像、エラー0 |
+| 保持・SEO | `python3 scripts/check_contracts.py _site` 54 HTML・50 sitemap URL、エラー0 |
+| 公開生成物の比較 | 作業前ハッシュと再ビルド後の全101ファイルのパス・SHA-256が一致。日英本文・サイトマップ・ナビ等を含む |
+| ソース変更範囲 | 日本語公開方針・規約、`helps/ko`本文と公開設定は作業前ハッシュと一致。Android作業ツリーはクリーン |
+| 文書 | 変更Markdownの相対リンク実在・行末空白・表構造を検証。新規テストコード追加なし |
+| 原本・旧判断 | 旧4資料ZIPのSHA-256一致を確認。旧推奨撤回の理由を記録し、過去の試験・証拠本文は保持 |
+| 法務・実機等 | 韓国専門家の確認・母語話者校了・新規Androidビルド／通信試験は未実施。Console現値はブラウザ参照接続の失効で未取得。設定変更なし |
+
+全体の未解決事項・順序は[T07公開チェックリスト](../korea-phase2/T07-open-decisions.md)、草案に不足する法定情報は[改修レビュー](review-and-sources.md)。草案の日付は施行日ではなく、同意・撤回機能を実装済みとする記録ではない。旧ZIPは履歴であり、最新の成果物はリポジトリ内の原本。
+
+### 今回の変更・追加ファイル一覧
+
+- [docs/privacy-policy/korea-phase2/README.md](../korea-phase2/README.md)
+- [docs/privacy-policy/korea-phase2/T05-KR-admob-decision.md](../korea-phase2/T05-KR-admob-decision.md)
+- [docs/privacy-policy/korea-phase2/T05-KR-admob-evidence.md](../korea-phase2/T05-KR-admob-evidence.md)
+- [docs/privacy-policy/korea-phase2/T05-KR-admob-google-questions.md](../korea-phase2/T05-KR-admob-google-questions.md)
+- [docs/privacy-policy/korea-phase2/T05-KR-google-response-assessment.md](../korea-phase2/T05-KR-google-response-assessment.md)
+- [docs/privacy-policy/korea-phase2/T05-KR-research.md](../korea-phase2/T05-KR-research.md)
+- [docs/privacy-policy/korea-phase2/T06-children.md](../korea-phase2/T06-children.md)
+- [docs/privacy-policy/korea-phase2/T07-compliance-requirements.md](../korea-phase2/T07-compliance-requirements.md)
+- [docs/privacy-policy/korea-phase2/T07-consent-notice.md](../korea-phase2/T07-consent-notice.md)
+- [docs/privacy-policy/korea-phase2/T07-implementation-options.md](../korea-phase2/T07-implementation-options.md)
+- [docs/privacy-policy/korea-phase2/T07-open-decisions.md](../korea-phase2/T07-open-decisions.md)
+- [docs/privacy-policy/korea-phase2/T07-pipa-legal-assessment.md](../korea-phase2/T07-pipa-legal-assessment.md)
+- [docs/privacy-policy/korea-phase2/T07-play-console-tasks.md](../korea-phase2/T07-play-console-tasks.md)
+- [docs/privacy-policy/korea-phase2/evidence-and-sources.md](../korea-phase2/evidence-and-sources.md)
+- [docs/privacy-policy/korea-phase2/release-matrix.md](../korea-phase2/release-matrix.md)
+- [docs/privacy-policy/korea-phase3/README.md](README.md)
+- [docs/privacy-policy/korea-phase3/drafts/privacy-policy/ko/index.md](drafts/privacy-policy/ko/index.md)
+- [docs/privacy-policy/korea-phase3/drafts/terms-of-use/ko/index.md](drafts/terms-of-use/ko/index.md)
+- [docs/privacy-policy/korea-phase3/open-items.md](open-items.md)
+- [docs/privacy-policy/korea-phase3/review-and-sources.md](review-and-sources.md)
+- [docs/privacy-policy/korea-phase3/validation.md](validation.md)
+- [docs/privacy-policy/korea-phase4/README.md](../korea-phase4/README.md)
+- [docs/privacy-policy/korea-phase4/T11-fix-plan.md](../korea-phase4/T11-fix-plan.md)
+- [docs/privacy-policy/korea-phase4/T11-implementation-report.md](../korea-phase4/T11-implementation-report.md)
+- [docs/privacy-policy/korea-phase4/T11-investigation.md](../korea-phase4/T11-investigation.md)
+- [docs/privacy-policy/korea-phase4/T11-test-plan.md](../korea-phase4/T11-test-plan.md)
+
+開始時から変更されていた`docs/.DS_Store`と、前段で作成済みの旧版ZIPは今回編集しない。新規の要件一覧・Playタスク以外は既存資料の更新を優先した。
