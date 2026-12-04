@@ -89,3 +89,68 @@
 - [docs/privacy-policy/korea-phase4/T11-test-plan.md](../korea-phase4/T11-test-plan.md)
 
 開始時から変更されていた`docs/.DS_Store`と、前段で作成済みの旧版ZIPは今回編集しない。新規の要件一覧・Playタスク以外は既存資料の更新を優先した。
+
+## 2026-11-29 T07暫定管理・Android実装設計の検証
+
+### 今回の範囲と判断履歴
+
+`docs-worldcalendar`の`fix-privacy-policy`、開始HEAD `b268d30170de19d4aa19c25c5a66397869e77101`。このコミットに今回変更前の文書・専門家前提の工程が残る。既存ZIP・Google回答要旨／原本未確認の記録・法令調査・過去検証本文を削除していない。新規資料は増やさず、Android設計を既存の実装方針書に統合した。
+
+変更理由：専門家レビューの直近予定がないため、開発者がA確認済み／B判断保留／C実装準備可能で管理する。直近実行をP0→P1にし、法的確認事項・公開前受入条件は保持する。文書上の設計準備と、基盤実装の受入、韓国公開の法的条件充足を分離した。法的条件は未充足／公開判定保留。
+
+Android参照：`/Volumes/ExtSSD/Projects/WorldCalendar`、`feat-for-korean`、HEAD `fec93742bbd2fc55f58dbb86eafb7fbaebf0e78b`。開始・終了時クリーン。ソース読取と既存生成物読取のみ。Provider・既存debug/release生成物とreportの不一致、主要証拠SHAは[設計第2節](../korea-phase2/T07-implementation-options.md)へ記録した。不一致は解消したと扱わずP0-03へ残す。
+
+### 変更ファイル一覧（8件、非公開Markdownのみ）
+
+| ファイル | 今回の変更 |
+|---|---|
+| [Phase 2 README](../korea-phase2/README.md) | 現行管理方針への入口注記 |
+| [T07対応要件](../korea-phase2/T07-compliance-requirements.md) | A/B/C一覧、保留の根拠・不足理由・影響、確認資料と版の限界 |
+| [T07同意仕様](../korea-phase2/T07-consent-notice.md) | 5状態、区分未確定時の遮断、画面順序・版・保存・拒否／撤回／復元 |
+| [T07実装設計](../korea-phase2/T07-implementation-options.md) | Androidの具体配置・Provider・全要求とSDK更新・共通許可・タスク・韓国語依存・次回依頼 |
+| [T07判断保留](../korea-phase2/T07-open-decisions.md) | 開発者管理、実施順序、二つの完了判定と技術受入、公開リスク |
+| [T07法的評価](../korea-phase2/T07-pipa-legal-assessment.md) | 過去の専門家前提と現行タスクを区別する入口注記。根拠本文保持 |
+| [Phase 3未決台帳](open-items.md) | 管理者・保留ID・P0/P1/P2依存を接続。法的論点・公開条件保持 |
+| [Phase 3検証](validation.md) | 本記録を追記。過去結果は保持 |
+
+### 検証結果
+
+| 検証 | 今回の結果 |
+|---|---|
+| productionビルド | `BUNDLE_PATH=vendor/bundle JEKYLL_ENV=production bundle exec jekyll build --trace`、成功 |
+| 既存テスト全体 | `node --test tests/*.test.cjs`：27件中26成功・0失敗・1スキップ。スキップはローカル韓国語プレビュー用。production除外試験は成功 |
+| 公開リンク | `python3 scripts/check_site.py _site`：54ページ・1,727内部リンク／画像、0エラー |
+| 保持・SEO | `python3 scripts/check_contracts.py _site`：54 HTML・50 sitemap URL、0エラー |
+| コンテンツポリシー | `BUNDLE_PATH=vendor/bundle bundle exec ruby scripts/check_content_policy.rb`：成功。news順序、detail route、草案除外、stale output除去、metadata拒否を確認 |
+| 公開生成物 | 作業前とproductionビルド後の全101ファイルのパス・SHA-256が一致。日英本文・ナビ・sitemap等不変 |
+| 内部資料 | 変更Markdownの相対リンク実在・表の列数・`git diff --check`を確認。管理3区分と規範の分類を別軸とし、旧A番号は新P番号の対応に残した |
+| 公開対象外 | `_config.yml`の`docs`・`helps/ko`除外、草案`published: false`、ko問い合わせ送信不可を維持。既存テストで出力・リンク漏れなし |
+| 変更制約 | git差分は上記8件のみ。Androidコード・AdMob／Firebase／Play設定・韓国語草案本文・help本文・日本向け公開文書は未変更。公開・提出・mainマージなし |
+
+実行環境は既存記録と同じローカルRuby4.0.9／Bundler2.5.22。コンテンツポリシー試験の定数再定義警告は既存環境由来で終了コード0。CIのRuby3.3.11では今回未実行。新規テストコードは追加していない。
+
+公開生成物の作業前ハッシュ記録は`/private/tmp/t07-preparation-site-before.json`。主要Android証拠ハッシュは設計書内に保持。作業用の文書書換え一時スクリプトは削除した。
+
+### 未解決事項・検証の限界
+
+B01〜07／C01〜13・P3台帳の法的確認は未了。必要同意区分、開発者とGoogleの責任分担、提供／移転分類、国・受領法人・保持期間、16〜18歳契約、証跡の証明十分性・期限、権利受付等は確定していない。SDK初期化前／撤回後の実通信、NPAの実信号、初期化時プリロード、復元の実挙動、同一ビルドの最終AABは未検証。Google現設定・実契約版、母語話者校了・専門家確認も未実施。文書検証の成功でこれらを充足扱いしない。
+
+次のAndroid依頼は[設計第8節](../korea-phase2/T07-implementation-options.md)のP0-01〜04。韓国NPA継続方針は維持し、必要な条件が未確定のまま韓国公開可とは判定しない。
+
+## KR-R01方式A反映・KR-R02再設計の検証（2026-12-04 JST）
+
+開始HEAD: Web `b268d30170de19d4aa19c25c5a66397869e77101`、Android `749c4b58e8c2856afd3b946e493a8ae80aea4cab`。Web開始時の8ファイルの未コミット変更を保持し、ローカル版を比較基準にした。過去の記録は削除していない。
+
+| 今回実施した検証 | 結果・限界 |
+|---|---|
+| productionビルド | `/private/tmp/kr-r01-r02/web`（改修版）と `web-baseline`（開始ローカル版）で `BUNDLE_PATH=/Volumes/ExtSSD/app/docs-worldcalendar/vendor/bundle JEKYLL_ENV=production bundle exec jekyll build --trace` 成功 |
+| 出力比較 | 両production出力101ファイルの相対パスとSHA-256一致。日英公開ページ、sitemap、ナビ、CSS/JSに変更なし |
+| 既存JS・草案・help試験 | `node --test tests/*.test.cjs`: 27件中26成功、失敗0、skip1（ko preview。今回はproduction出力のみで、help本文改修なし） |
+| サイトリンク | `python3 scripts/check_site.py _site`: 54ページ・1,727内部リンク／画像、0エラー |
+| 既存公開・SEO保持 | `python3 scripts/check_contracts.py _site`: 54 HTML・50 sitemap URL、0エラー |
+| Markdownリンク | 今回変更したAndroid／Web文書の相対リンク全件実在、0エラー |
+| 非公開維持 | docs・韓国語法務草案・helpはproduction出力なし、koリンク／hreflangの漏出なし、問い合わせ草案はdisabled・送信不可を既存試験で確認 |
+| Android実装不変 | 今回は文書のみ。P0〜P2コード・テスト、ビルド設定・同梱規約は変更なし。Android Unit/Compose/build・通信を今回再実行したとはしない |
+| 法的意味・未確定情報 | 製品A決定／設計完了／追加実装未着手／法的条件保留／公開承認未実施を分離。LLC・米国のみを断定せず、GAPの既存回答と原本未確認を区別 |
+
+公式Google資料の今回の確認範囲と取得不能URLは [現行計画](../korea-phase2/KR-R01-R02-current-plan.md) に記録。法令全件の再監査・法的適合認定・母語話者校正・実契約原本／Console確認は実施していない。Ruby4.0系の既存vendor依存を使ったローカル検証でありCI環境の再実行ではない。ビルドは作業用コピー内だけで行い、本番公開・設定変更・mainマージは行っていない。

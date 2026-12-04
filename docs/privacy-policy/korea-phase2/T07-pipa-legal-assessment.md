@@ -1,5 +1,7 @@
 # T07 PIPA現行法・AdMob適用評価
 
+> 現行管理方針（2026-11-29）：専門家レビューは直近タスクに設定せず、開発者が[確認済み・判断保留・実装準備可能](T07-compliance-requirements.md)で管理する。本文の専門家前提の記述は確認論点・過去判断として保持し、現在の着手順序は[T07台帳](T07-open-decisions.md)を優先する。法的条件未確定のまま公開可とはしない。
+
 基準・確認日：2026-11-29（JST）。非公開。**開発判断のための調査資料であり、正式な法律意見書ではない。** 日本語の条文説明は調査者の要約。韓国語原文を優先する。
 
 関連：[Google回答評価](T05-KR-google-response-assessment.md)／[実装方針](T07-implementation-options.md)／[未決事項](T07-open-decisions.md)。既存の[T07](T07-consent-notice.md)・[T05証拠](T05-KR-admob-evidence.md)を維持し、本日再確認した範囲だけを更新情報として扱う。
