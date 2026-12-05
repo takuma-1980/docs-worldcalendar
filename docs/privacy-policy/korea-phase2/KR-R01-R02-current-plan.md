@@ -107,3 +107,23 @@ KR-R06は画面文言・母語話者・TalkBack校正、KR-R08は承認後のWeb
 | KR-R10 | 最終AAB・マージ・審査申請未実施 | C13、KR-R02〜09の該当条件と公開承認 |
 
 直近は設計レビュー→KR-R02の無効な基盤を含む実装とKR-R03の通信受入準備。KR-R04は既存資料の不足を管理する。Google追加照会・専門家依頼は実行予定にしない。法的条件充足・本番有効化・韓国公開は別々に承認する。
+
+
+## KR-R03 通信検証への引継ぎ参照（2026-12-05）
+
+Androidリポジトリ `WorldCalendar` のレビュー対象HEADは `221dd7411a4dcf7142e15e0a5787d7eb8a3137af`、関連[PR #113](https://github.com/takuma-1980/WorldCalendar/pull/113)。以下をローカル作業ツリーに追加した（正式方針本文への反映・公開はKR-R04の別工程）。
+
+- `docs/release-plans/korea/KR-R03-communication-test-plan.md`: シナリオ、観測限界、未完項目の再実施と復旧手順。
+- `docs/release-plans/korea/KR-R03-communication-results.md`: SDK／Manifest、通信観測、判定、問題と未確認、実測時間・回数。
+- `docs/release-plans/korea/KR-R03-data-processing-inventory.md`: データ項目別の確認レベルとUNKNOWN、KR-R04／09への引継ぎ。
+- `docs/release-plans/korea/kr-r03-evidence/`: 匿名化集計・source／APK hash・実解決・Manifest・公式資料版差。raw capture／識別子等をGitへ含めない。
+
+実解決はGMA25.4.0、Firebase BoM34.10.0／Analytics23.0.0。公式SDK開示25.5.0との版差を保持する。NPAは共通factoryのString指定と公式Legacy例Intの差が既知未解決であり、wire／Google側処理は未確認。初期化のみでアプリUIDの通信を観測したが、payload・プリロードか否か・SDK内訳は未確定。Analytics停止設定と対象PIDのmanifest deactivatedログは確認し、他Firebase処理／AdMob測定／過去GAデータを同一視しない。
+
+KR-R04は台帳の可能性・静的確認・実行時ログ・metadataと実payloadを区別し、受領法人・全処理／保存国・保存期間を推定で埋めない。P3-01〜04・10、B／C台帳の法的判断保留を維持する。KR-R09は本番refresh／広告ソース／年齢・Data safety・契約原本・旧配布版／過去データを読取確認する。方式Aの製品方針を変更せず、個別同意／移転同意の要否を本検証で確定しない。
+
+KR-R02-09は保留、JapanKoreaNpa本番Unresolved、正式ko文書・helpの未公開を維持。重要な実通信項目がPARTIALであるため、調査結果のレビュー可能状態と技術的公開条件全充足、法的適合、本番有効化、韓国公開承認を分ける。過去のKR-R01／02や草案は履歴として保持する。
+
+KR-R03最終所見: 独立factoryデータAVD（Google account0、先行SDK初期化試験なし）の未受諾180秒でも、app UID受信2,930,713／送信22,431 bytes。install後・launch前は0/0。Firebase eager registrarとmeasurement Dynamite remote194選択を確認したが、この通信全体の内訳・payloadは未確定。Analyticsのmanifest deactivatedログと、SDK自身の初期化／通信を区別する。前段初期化後の小通信だけではなく独立初回でも通信ありを確認したため、KR-R04で処理開始時期の重要所見として扱う。
+
+またデモ資源destroy後180秒に追加loaded callback0だったが、app UID受信836／送信1,165 bytesが残った。既発要求完了・接続終了・診断等は候補であり、新規広告loadとは断定しない。受領法人・処理国・保存期間・法的根拠は未確定。本番修正は行わず、依存・初期化の段階比較やNPA型実効性の追加検証を別レビューへ引き継ぐ。主環境の選択Unit56件／Instrumented15件成功、lint0/0、両debug policyとkoreaPending AAB build成功は、実通信の全項目確認や公開承認の代用ではない。
