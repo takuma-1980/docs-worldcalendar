@@ -127,3 +127,9 @@ KR-R02-09は保留、JapanKoreaNpa本番Unresolved、正式ko文書・helpの未
 KR-R03最終所見: 独立factoryデータAVD（Google account0、先行SDK初期化試験なし）の未受諾180秒でも、app UID受信2,930,713／送信22,431 bytes。install後・launch前は0/0。Firebase eager registrarとmeasurement Dynamite remote194選択を確認したが、この通信全体の内訳・payloadは未確定。Analyticsのmanifest deactivatedログと、SDK自身の初期化／通信を区別する。前段初期化後の小通信だけではなく独立初回でも通信ありを確認したため、KR-R04で処理開始時期の重要所見として扱う。
 
 またデモ資源destroy後180秒に追加loaded callback0だったが、app UID受信836／送信1,165 bytesが残った。既発要求完了・接続終了・診断等は候補であり、新規広告loadとは断定しない。受領法人・処理国・保存期間・法的根拠は未確定。本番修正は行わず、依存・初期化の段階比較やNPA型実効性の追加検証を別レビューへ引き継ぐ。主環境の選択Unit56件／Instrumented15件成功、lint0/0、両debug policyとkoreaPending AAB build成功は、実通信の全項目確認や公開承認の代用ではない。
+
+## KR-R04追補（2026-12-05）
+
+韓国語の方針・規約・方式B問い合わせ案内を[公開候補として作成](../korea-phase3/KR-R04-document-results.md)。KR-R03は調査工程完了、個別PARTIALは維持。Android `36ea878` でNPAを整数 `1` に修正し、共通factory、実AdRequestの値、デモバナー・ネイティブ表示を機能試験で受入済み。従来の実通信証跡はString指定時の履歴で、Int指定後のwire・サーバー処理・自動更新・本番ユニットは未確認。
+
+Firebase Analytics SDKとFirebase依存を保持し、Analytics利用状況の新規収集停止、Analytics広告ID収集停止、広告パーソナライズ信号停止のManifest設定を維持。対象プロセス・操作の停止検証は完了。削除比較KR-R03-A01は開発者判断で対象外。暗号化payloadと個々の通信主体、技術的公開条件の全充足、法的適合性は未確認・保留。KR-R02-01〜08は技術基盤受入済み、09は本番有効化保留。残りは[公開条件](../korea-phase3/KR-R04-open-decisions.md)とKR-R05〜10へ引き継ぐ。
