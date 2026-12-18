@@ -14,9 +14,16 @@ For local events, you can set recurrence and multiple notifications. For events 
 
 ### Recurrence options
 
-On the event creation or editing screen, select the recurrence setting. Available options are no recurrence, daily, weekly (on the starting weekday), monthly (on the Nth weekday, the last day of the month, or the last occurrence of a weekday), yearly on the same date, and a custom weekly pattern. If the start date is the last day of the month, you can choose to repeat on the last day of each month. If it is the last occurrence of that weekday in the month, you can choose to repeat on the last occurrence of that weekday each month. Follow the options shown on screen to specify weekdays and weeks. All-day weekly, monthly weekday-based, and yearly recurrences are expanded using the calendar currently displayed. As a result, an all-day event repeating on the Nth weekday of each month, for example, may fall on different dates in the input calendar and the displayed calendar. Dates that do not exist in a particular year, such as February 29 or Pagume 6 in the Ethiopian calendar, are not shown in that year.
+On the event creation or editing screen, select the recurrence setting. Available options are no recurrence, daily, weekly (on the starting weekday), monthly (on the Nth weekday, the last day of the month, or the last occurrence of a weekday), yearly on the same date, and a custom weekly pattern. If the start date is the last day of the month, you can choose to repeat on the last day of each month. If it is the last occurrence of that weekday in the month, you can choose to repeat on the last occurrence of that weekday each month. Follow the options shown on screen to specify weekdays and weeks.
 
-An existing event may not be editable if its recurrence rule cannot be represented by the app's available options. Rules for the last occurrence of a weekday each month and the last day of each month can also be loaded. Other recurrences use the recurrence calendar saved with the event, which is usually the input calendar. Notifications also use the input calendar, so their dates may differ from those in the calendar currently displayed.
+Local events, including all-day events, repeat according to the recurrence calendar saved with the event. Older events without a saved recurrence calendar use their input calendar. Switching the display calendar preserves the instant (epoch) of each occurrence. Notifications are scheduled relative to those occurrences. Existing exclusion keys do not migrate automatically when you edit the calendar or rule. Check the resulting dates and exclusions after editing.
+
+Examples for the Korean lunar calendar
+
+- A yearly event starting on day 1 of leap month 6 in 2025 occurs on day 1 of regular month 6 in 2026 and 2027, when there is no leap month 6.
+- A monthly event starting on day 30 of regular month 6 in 2025 without an explicit day-of-month rule occurs on day 29 in the following leap month 6. A rule explicitly requiring day 30 skips months without it. A last-day rule uses the actual last day of each regular or leap month. A yearly same-date event skips years without the required day.
+
+A count (COUNT) limits the number of occurrences. An end date (UNTIL) limits how far the event repeats. Korean lunar recurrence stays within the supported range. Existing rules the editor cannot represent may be read-only.
 
 ### End a recurrence
 
@@ -36,7 +43,7 @@ In the notification section of the local event creation or editing screen, tap a
 
 Tap a configured notification row to change its timing. Use the “×” (remove notification) on the row to remove it. For local events, the last remaining notification cannot be removed.
 
-If an event has multiple notification times, a notification is sent at each one. Notification timing for local events uses the calendar selected when entering the event. Notifications cannot be added to events in subscribed calendars. You can also set notification times for events from device calendars. Turn on event notifications under <img class="button-icon" src="../../assets/icons/settings.svg" width="20" height="20" alt="Gear"> (Settings) > event management > account integration. If notifications are also enabled in the device calendar, another app may send a notification as well, resulting in duplicates.
+If an event has multiple notification times, the app schedules each one. Notifications cannot be added to events in subscribed calendars. You can also set notification times for events from device calendars. Turn on event notifications under <img class="button-icon" src="../../assets/icons/settings.svg" width="20" height="20" alt="Gear"> (Settings) > event management > account integration. If notifications are also enabled in the device calendar, another app may send a notification as well, resulting in duplicates.
 
 ### Requirements for receiving notifications
 

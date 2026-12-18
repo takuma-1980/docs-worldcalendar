@@ -44,7 +44,7 @@ Tap Today to return to the current date. The app moves to the date corresponding
 
 Tap a date on the calendar to open its day details, showing holidays and events for that day. If there are no events, a message indicates this. Use your device's back action to close day details and return to the calendar.
 
-Switching calendar systems does not automatically add every country's holidays. To display Japanese holidays, add the Japanese holiday preset from iCal subscriptions under <img class="button-icon" src="../../assets/icons/settings.svg" width="20" height="20" alt="Gear"> (Settings) > event management. See [Adding a Public Calendar](08-subscriptions.md#ical-add) for the steps. The Japanese lunisolar calendar also displays the 24 solar terms.
+Switching calendar systems does not automatically add every country's holidays. To display Japanese or Korean holidays, add the relevant holiday preset from iCal subscriptions under <img class="button-icon" src="../../assets/icons/settings.svg" width="20" height="20" alt="Gear"> (Settings) > event management. See [Adding a Public Calendar](08-subscriptions.md#ical-add) for the steps. The Japanese and Korean lunar calendars also display the 24 solar terms.
 
 ### Select an event
 
