@@ -28,8 +28,8 @@
     "privacy-policy/index.md": "2083fa66b362db603e965cd8af52e3e63f5dfd09ca513cdbc312e3c0f0a53aa3",
     "privacy-policy/ja/index.md": "2083fa66b362db603e965cd8af52e3e63f5dfd09ca513cdbc312e3c0f0a53aa3",
     "privacy-policy/en/index.md": "92593d94f1b202813ab7d056537730389b8fa078224955da703f2f551a6ff6aa",
-    "terms-of-use/ja/index.md": "2fbd18e6cafba2dbc203dbadc47b6304bf9a1d0c1aefca00a33cf6b94a5a8654",
-    "terms-of-use/en/index.md": "0c385983970f8881a1bdf2fac13c6f32149dd260b51d4fa2254235e10d552c9e",
+    "terms-of-use/ja/index.md": "3bf87a6f0814c7a44c6030d467946af29c408fca426c70d00a76a3afd7a0e104",
+    "terms-of-use/en/index.md": "3b4262b52bbca8253f24f1ba770184a2f390bb3373b29805759664dff007373d",
     "disclaimer/ja/index.md": "28d92612917906273f6e978d57080efebc276743eec75f9af2f1d756bb8c81ec",
     "disclaimer/en/index.md": "3c28af70c63cb65152edb9a367e64deb33b080439d1e53ce7c917385b05ff2cb"
   },
@@ -98,6 +98,13 @@
         "terms-of-use/ja/index.md"
       ],
       "reason": "Developer-authorized working-branch revisions for candidate review. This records candidate wording only. Formal wording, effective dates, and publication require separate approval."
+    },
+    "KR-R08 Phase 4-R": {
+      "documents": [
+        "terms-of-use/en/index.md",
+        "terms-of-use/ja/index.md"
+      ],
+      "reason": "Developer-authorized review-only notice identifying the unapproved revision and the undetermined effective date. Remove the notice and recheck the wording before formal registration."
     }
   }
 }

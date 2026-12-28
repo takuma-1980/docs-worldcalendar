@@ -6,6 +6,10 @@ lang: en
 
 # WorldCalendar Terms of Use
 
+**Draft revision for review (not approved or published)**
+
+This is a proposed revision of the Terms of Use. October 18, 2026 is the date the current Terms were established and took effect. The effective date of this proposed revision has not been determined.
+
 Date established: October 18, 2026
 
 Effective date: October 18, 2026
