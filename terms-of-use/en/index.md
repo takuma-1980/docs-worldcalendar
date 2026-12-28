@@ -6,6 +6,10 @@ lang: en
 
 # WorldCalendar Terms of Use
 
+**Draft revision for review (not approved or published)**
+
+This is a proposed revision of the Terms of Use. October 18, 2026 is the date the current Terms were established and took effect. The effective date of this proposed revision has not been determined.
+
 Date established: October 18, 2026
 
 Effective date: October 18, 2026
@@ -16,9 +20,11 @@ WorldCalendar (the “App”) is provided by the individual developer distributi
 
 ## 2. Service Description
 
-The App provides calendar display and date conversion for the Gregorian, lunisolar (Kyureki), Julian, Hebrew, Hindu lunisolar (Amanta), and Ethiopian calendars, as well as event, recurrence, and notification management. It also offers Rokuyo and the 24 solar terms for reference, and home screen widgets.
+The App provides calendar display and date conversion for the Gregorian, Japanese lunisolar (Kyureki), Julian, Hebrew, Hindu lunisolar (Amanta), and Ethiopian calendars, as well as event, recurrence, and notification management. It also offers Rokuyo and the 24 solar terms for reference, and home screen widgets.
 
-Depending on permissions and settings, users can connect calendars available on their Android device, such as Google Calendar, and subscribe to public iCal/ICS feeds. The App is provided free of charge and displays advertisements through Google AdMob. Available features depend on the device, OS, permissions, settings, and support provided by external services. See [Help](../../helps/en/index.md) for instructions and detailed conditions.
+App versions that support the Korean lunar calendar also offer its date display and conversion.
+
+Depending on permissions and settings, users can connect calendars available on their Android device, such as Google Calendar, and subscribe to public iCal/ICS feeds. The App is free, requires no sign-in of its own, and displays advertisements through Google AdMob. Available features depend on the app version, device, OS, permissions, settings, and support provided by external services. See [Help](../../helps/en/index.md) for instructions and detailed conditions.
 
 ## 3. Conditions of Use and Prohibited Conduct
 
@@ -44,9 +50,11 @@ Displayed dates are based on the App's calculation methods. Dates may differ fro
 
 The App uses midnight in Japan for Kyureki, midnight in Jerusalem for the Hebrew calendar, and midnight in India for the Hindu lunisolar calendar as the basis for date display. In the App, Hebrew calendar dates change at midnight in Jerusalem rather than at sunset. The App's Hindu lunisolar calendar display uses the Amanta system, with day numbers based on elapsed days from the start of the month; it does not implement a religious calendar based on sunrise or tithi. Ethiopian date display uses 6 a.m. in Addis Ababa, with a different basis used for timed event entry. See [Calendar Help](../../helps/en/02-calendars.md#calendar-limits) for details of date boundaries and calculation methods. Use Rokuyo and solar terms as reference information as well.
 
+The Korean lunar calendar supports January 1, 1900 through December 31, 2050, inclusive, in Gregorian dates. Its display date changes at midnight in Seoul. It uses modern astronomical calculations that account for historical timekeeping, so results may differ from historical publications or official calendars. The Japanese lunisolar calendar uses a separate method.
+
 ### Holiday Information
 
-The Japanese holiday preset obtains information from a public ICS feed provided by Google. Holiday and observance dates may change due to legislation, announcements by authorities, religious decisions, or other circumstances. Updates may be delayed, and information may be missing or inconsistent, depending on the provider and synchronization status. The App's display is not guaranteed to serve as a substitute for official holiday information. Check official information from the relevant regional authorities or other responsible bodies for important dates.
+The Japanese holiday preset and the Korean holiday preset, where available, subscribe to public ICS feeds provided by Google. Selecting the Korean lunar calendar or changing the app language does not add Korean holidays. Holiday and observance dates may change due to legislation, announcements by authorities, religious decisions, or other circumstances. Updates may be delayed, and information may be missing or inconsistent, depending on the provider and synchronization status. The App's display is not guaranteed to serve as a substitute for official holiday information. Check official information from the relevant regional authorities or other responsible bodies for important dates.
 
 ### Events, Data Management, and Notifications
 

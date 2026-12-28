@@ -33,6 +33,12 @@ Choose whether the recurrence never ends, ends on a specified date, or ends afte
 
 When deleting a recurring event, choose to delete only this occurrence, this and all future occurrences, or all occurrences including past ones, then tap the action button to proceed. For recurring events in a device calendar, deleting only some occurrences may not be reflected in the device calendar. Check the device's calendar after deleting.
 
+<a id="previously-excluded-occurrence"></a>
+
+### Previously excluded occurrences after an update
+
+A daylight saving time calculation fix changes the occurrence time for some timed daily, weekly, monthly, and yearly Hebrew calendar events. After updating, a previously deleted occurrence may reappear and trigger a notification. To exclude it again, open that occurrence, tap **Delete**, choose **Delete this occurrence only**, then tap **Execute**.
+
 <a id="05-section-2"></a>
 
 ## Set notifications
@@ -47,7 +53,7 @@ If an event has multiple notification times, the app schedules each one. Notific
 
 ### Requirements for receiving notifications
 
-On Android 13 and later, you must allow notifications for WorldCalendar. Event notifications are not shown if permission is denied. Device power-saving settings and alarm restrictions may delay notifications.
+On Android 13 and later, allow WorldCalendar notifications to receive event reminders. If notification permission is denied, event reminders do not appear. If the device does not let the app schedule an exact alarm, the app tries to schedule an inexact alarm. Power-saving settings, Android restrictions, and device behavior can delay or prevent reminders. Check important event times in the app as well.
 
 ### Open an event from a notification
 

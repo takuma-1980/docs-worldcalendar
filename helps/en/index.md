@@ -40,7 +40,7 @@ Learn how to use and configure WorldCalendar. Choose the topic that best matches
 
 Screen and control names in this English guide are translations of the Japanese app interface reviewed for this documentation. Wording in the app may differ. Android settings screens also vary by Android version and device.
 
-Reviewed: October 18, 2026 · App version: WorldCalendar 1.0.5
+Screen labels were checked against WorldCalendar 1.0.5. This revision also refers to the candidate source for the shared Japan–Korea release. Available features and setup steps depend on the app version and release configuration.
 
 [Privacy policy](../../privacy-policy/en/index.md)
 

@@ -8,7 +8,9 @@ lang: en
 
 WorldCalendar is a calendar app that lets you view dates using several calendar systems, including the Gregorian calendar. Events and settings are generally stored on your device. You can also display events from device calendars and iCal calendars by connecting them.
 
-WorldCalendar does not require its own sign-in. In Korea, the app is for users aged 16 or older. On first launch in Korean, the app displays the existing Korean terms included with the app. The formal Korean terms and privacy policy are pending. The links open the English web documents.
+WorldCalendar is free and requires no sign-in of its own. In the current legacy flow, read and accept the terms shown at first launch. With the app in Korean, this screen shows the existing bundled Korean terms, while the Terms and Privacy Policy links in Settings open the English web documents. Formal Korean documents and the Korean-language contact channel are pending approval.
+
+In Korea, the app is for users aged 16 or older. Once the new startup flow is approved and enabled for a release, users in that release accept the Terms of Use and acknowledge the Privacy Policy separately.
 
 This help identifies buttons without text by their symbol and function, such as “+” (add event). For buttons that are difficult to describe in text, it includes an icon showing their actual shape.
 

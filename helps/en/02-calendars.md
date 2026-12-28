@@ -30,7 +30,7 @@ The Korean lunar calendar supports **January 1, 1900 through December 31, 2050, 
 
 The app generates its month index from a fixed version of its V2 astronomical model. It uses the index for date conversion, recurrence, and notification checks. It computes events such as new moons and the 24 solar terms at runtime. The former KASI month table and solar-term CSV are test data. Solar terms appear on the calculated term dates in Gregorian years 1900 through 2050. Date conversion covers every supported day, including days without a solar term.
 
-The app uses historical timekeeping conventions when calculating new-moon dates through 1912. The resulting dates may differ from calendars published at the time or from future official calendars. Differences from official calendars are reviewed for each release. The Japanese lunisolar calendar follows a separate method.
+The Korean lunar calendar uses modern astronomical calculations that account for historical timekeeping. For new moons dated through 1912, including 1912 itself, in the app’s standard time series, it applies a historical time basis. For new moons from 1913 onward and all 24 solar terms, it uses a fixed standard time series that excludes daylight saving time. Results may differ from historical publications or future official calendars. The Japanese lunisolar calendar uses a separate method.
 
 <a id="calendar-limits"></a>
 
@@ -48,6 +48,7 @@ The app uses the following boundaries for date display.
 | --- | --- |
 | Gregorian and Julian | Midnight in the device's time zone |
 | Japanese lunisolar | Midnight in Japan time |
+| Korean lunar | Midnight in Seoul time |
 | Hebrew | Midnight in Jerusalem time (not sunset) |
 | Indian lunisolar (Amanta) | Midnight in India time (different from sunrise or the tithi used in religious calendars) |
 | Ethiopian | 6:00 a.m. in Addis Ababa time |
