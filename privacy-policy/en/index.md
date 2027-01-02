@@ -9,7 +9,7 @@ description: WorldCalendar's privacy policy covers events and settings, advertis
 
 Originally established: September 13, 2026
 
-Effective date of this revision: November 23, 2026.
+Effective date of this revision: January 4, 2027.
 
 WorldCalendar (the “App”) is provided by an individual developer using the name “takuborn” on Google Play. This policy explains information handled, purposes, transmission to external services, retention, deletion and contact procedures.
 
@@ -17,7 +17,13 @@ WorldCalendar (the “App”) is provided by an individual developer using the n
 
 No App-specific account registration or login is required. Event titles, dates, times, notes, locations, reminders and settings are mainly stored on your device for event management, notifications and widgets. Terms acceptance time, version, language and app version are also stored locally.
 
-Event contents are not sent to a server managed by the developer. However, the advertising SDK, calendar integration, ICS subscriptions and Android backup described below may process information outside the device.
+The contents of calendar events are not sent to servers managed by the developer. However, the usage analytics, advertising SDK, calendar integration, ICS subscriptions, and Android backup described below may involve the processing of information outside the device.
+
+### Usage Analytics with Firebase Analytics
+
+App versions distributed in Japan with Firebase Analytics (Google Analytics 4) enabled use this service to understand and analyze how the App is used. This section also applies if you continue to use one of these versions. Analytics reports include records for version 1.0.8. Observed event types include screen views, app engagement, session starts, first opens, and app uninstalls.
+
+The Firebase Analytics SDK generates an identifier used to distinguish app installations (an app instance ID). For usage analysis, Google may process information such as the app version, device and operating system details, approximate location, and the app instance ID. Depending on device settings, app configuration, and other conditions, Google may also process the advertising ID. See [Google Analytics data collection](https://support.google.com/analytics/answer/11593727?hl=en) for details. For AdMob advertising measurement, see Section 2.
 
 ## 2. Advertising with Google AdMob
 
@@ -53,6 +59,10 @@ Backup/restoration is not guaranteed. Uninstalling may not delete backups. See [
 
 Events and related data remain until you delete them. Use the App's deletion functions, clear its storage or uninstall to remove app-specific local data. This is separate from deletion by external services.
 
+### Firebase Analytics
+
+In the App's Analytics property, the retention periods for event-level and user-level data covered by these settings are each set to two months. With the reset setting enabled in this property, each new event from a user resets the retention period for user-level data associated with that user's identifier. This reset does not apply to event-level data. Google automatically deletes data covered by these settings in a monthly process after the retention period ends. These settings do not apply to standard aggregated reports. See [Google Analytics data retention](https://support.google.com/analytics/answer/7667196?hl=en) for details. To ask about deleting specific data, use the contact channel in Section 8.
+
 ### AdMob
 
 Advertising retention/deletion depends on Google's and other providers' purposes, contracts and policies. The developer cannot provide confirmed details of the retention periods and deletion request procedures for individual advertising data applicable to this App. Use Section 8 and [Google's information management/deletion guidance](https://policies.google.com/privacy?hl=en). The developer cannot identify and delete all advertising data held by Google.
@@ -75,6 +85,8 @@ Records are normally retained for 1 year after resolution and deleted monthly fr
 
 Google processes AdMob advertising data. The contracting entity for AdMob is Google Asia Pacific Pte. Ltd. The contracting entity does not necessarily identify every Google or other recipient/processor or processing country.
 
+Google processes usage data from Firebase Analytics. The App uses the free standard service. The published [standard Google Analytics Terms of Service](https://marketingplatform.google.com/about/analytics/terms/jp/) identify Google LLC as the contracting entity. Data may be processed outside Japan. The contracting entity alone does not identify every recipient, processor, or country where processing takes place. See [how Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites?hl=en).
+
 Inquiries use Google LLC's free consumer Google Groups and Gmail, under Google's Terms and Privacy Policy. External calendar, ICS and backup providers handle their respective information. Information may be processed outside Japan.
 
 For inquiries, review the [notice and consent checkbox](/en/contact/) and agree before composing an email. The body includes your consent statement and notice version; the received message is used to check your expressed consent. No automatic sending occurs. Direct emails and messages missing consent are not automatically treated as consented.
@@ -91,6 +103,8 @@ Identity checks use the minimum necessary information. For inquiry-record deleti
 
 If information cannot be identified or retention duties or other reasons prevent fulfillment, reasons and available procedures are explained. External-provider procedures may be necessary. Deleting local data or an advertising ID differs from deleting data held by Google.
 
+Requests regarding Firebase Analytics, including access and deletion requests, can also be submitted through the contact channel above. For each request, the developer will assess what can be done based on the data they can identify, and will explain the procedures available to you.
+
 Rights requests are not automatically refused solely for lack of consent to overseas handling. Minors should contact the developer with a parent/guardian where necessary, depending on their ability to understand the notice. A checkbox alone does not establish age, capacity or guardian consent.
 
 On the developer's side, access to inquiry contents is restricted to the developer. Management Google accounts use two-step verification and management devices use screen locks. Questions about safeguards are also accepted above.
@@ -100,3 +114,5 @@ On the developer's side, access to inquiry contents is restricted to the develop
 This policy is revised as laws, features or information handling change. Changes and effective dates are announced here and on the official website, and in Google Play release notes with the next app update. Any required separate explanation/consent procedure is provided separately.
 
 - September 13, 2026: Policy established.
+- November 23, 2026: Revised.
+- January 4, 2027: Added information about Firebase Analytics usage analysis in affected versions distributed in Japan, retention and deletion settings, processing by Google, and where to send rights requests.
