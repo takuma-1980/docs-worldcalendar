@@ -12,16 +12,25 @@ WorldCalendar lets you switch the calendar system used to display dates. Calenda
 
 ## Available calendar systems
 
-### Six calendar systems
+### Seven calendar systems
 
 - **Gregorian calendar**: The calendar commonly used internationally.
 - **Japanese lunisolar calendar**: Combines the phases of the Moon with the solar year. It is known as a historical calendar of Japan and other parts of East Asia.
+- **Korean lunar calendar**: A Korean lunisolar calendar.
 - **Julian calendar**: A solar calendar widely used before the Gregorian calendar and still used in some church calendars.
 - **Hebrew calendar**: Combines lunar and solar cycles and is used for Jewish observances and other purposes.
 - **Indian lunisolar calendar (Amanta; Hindu calendar)**: An Indian calendar system displayed using the Amanta convention. Day 1 is the Indian Standard Time date of the new moon. Consecutive day numbers count from day 1 of the month and differ from religious tithi.
 - **Ethiopian calendar**: A calendar with 13 months used in Ethiopia and elsewhere.
 
 The Hindu and Japanese lunisolar calendar displays may take a little time to load.
+
+## Korean lunar dates and leap months
+
+The Korean lunar calendar supports **January 1, 1900 through December 31, 2050, inclusive**, in Gregorian dates. Early January 1900 includes dates in lunar year 1899. The calendar and date pickers limit selection to this range. Where an out-of-range date needs to be shown, the app indicates that the lunar date is unavailable. A regular month and its leap counterpart are distinct, such as month 6 and leap month 6. The month containing the winter solstice takes priority as month 11, so Gregorian December 22, 2033 starts leap month 11.
+
+The app generates its month index from a fixed version of its V2 astronomical model. It uses the index for date conversion, recurrence, and notification checks. It computes events such as new moons and the 24 solar terms at runtime. The former KASI month table and solar-term CSV are test data. Solar terms appear on the calculated term dates in Gregorian years 1900 through 2050. Date conversion covers every supported day, including days without a solar term.
+
+The Korean lunar calendar uses modern astronomical calculations that account for historical timekeeping. For new moons dated through 1912, including 1912 itself, in the app’s standard time series, it applies a historical time basis. For new moons from 1913 onward and all 24 solar terms, it uses a fixed standard time series that excludes daylight saving time. Results may differ from historical publications or future official calendars. The Japanese lunisolar calendar uses a separate method.
 
 <a id="calendar-limits"></a>
 
@@ -39,6 +48,7 @@ The app uses the following boundaries for date display.
 | --- | --- |
 | Gregorian and Julian | Midnight in the device's time zone |
 | Japanese lunisolar | Midnight in Japan time |
+| Korean lunar | Midnight in Seoul time |
 | Hebrew | Midnight in Jerusalem time (not sunset) |
 | Indian lunisolar (Amanta) | Midnight in India time (different from sunrise or the tithi used in religious calendars) |
 | Ethiopian | 6:00 a.m. in Addis Ababa time |

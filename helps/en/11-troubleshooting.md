@@ -80,6 +80,10 @@ Find the item closest to the issue you are experiencing. If you cannot find a sc
 
 **Solution:** Search again using words found in those fields.
 
+### A previously deleted occurrence reappeared or sent a notification
+
+This can occur after updating with timed Hebrew calendar recurrences. See [how to exclude just that occurrence again](05-recurrence-notifications.md#previously-excluded-occurrence).
+
 <a id="notification-missing"></a>
 
 ### Notifications do not arrive
@@ -158,6 +162,10 @@ Find the item closest to the issue you are experiencing. If you cannot find a sc
 
 **Solution:** Tap <img class="button-icon" src="../../assets/icons/widget-settings.svg" width="20" height="20" alt="Gear"> (Settings) in the upper-right corner of the widget, then tap Save. If this does not help, remove the widget from the home screen and add it again.
 
+## The app cannot open my calendar data
+
+Check the preservation status shown on screen and keep the app data. If the message asks you to restart, tap **Close app**, then reopen WorldCalendar as usual. See [Preserving the original and checking recovery](10-backup-migration.md#database-recovery).
+
 <a id="migration-missing-data"></a>
 
 ## Events are missing after transferring devices
@@ -169,6 +177,8 @@ Find the item closest to the issue you are experiencing. If you cannot find a sc
 **Check:** Check that Android restoration has completed and that device calendars are syncing with the same account.
 
 **Solution:** Set up device calendar permissions and integration again, then sync iCal subscriptions again. See [Backup and Changing Devices](10-backup-migration.md) for details.
+
+In Korean, the Terms and Privacy Policy links open the English web documents. Formal Korean documents and the Korean-language contact channel are pending approval. See the existing [contact notice in English](/en/contact/).
 
 <a id="11-section-3"></a>
 

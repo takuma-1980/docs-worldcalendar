@@ -56,6 +56,8 @@ Enter start and end dates using the calendar system displayed on the entry scree
 
 Open the event's details and tap <img class="button-icon" src="../../assets/icons/edit.svg" width="20" height="20" alt="Pencil"> (Edit). Change the fields, then tap Save. You cannot change an existing event's storage destination. Device calendar events can be edited when their calendar is writable and sync is enabled.
 
+An out-of-range non-recurring Korean lunar event shows the reason and can be edited using the Gregorian calendar. When editing an out-of-range recurring event would change the meaning of its rule, the event is read-only. Check the dates and recurrence settings when editing an event or making a separate copy. Event entry, lists, and details use 24-hour time regardless of the device setting. Display language and format changes preserve saved times.
+
 ### Duplicate an event
 
 In the event's details, tap <img class="button-icon" src="../../assets/icons/content-copy.svg" width="20" height="20" alt="Two overlapping sheets of paper"> (Duplicate). This is also available for read-only events. An entry screen opens for the copy, initially set up as a new in-app event. If a destination selector is available, you can change it. Check the details, date, and time, then tap Save to create a separate event from the original.

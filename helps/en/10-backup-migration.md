@@ -46,6 +46,14 @@ Device calendar events are managed through Android accounts, so also check the s
 
 Events or settings may not be restored if the operating system or device manufacturer did not perform a backup, if the backed-up app version differs from the current version, or for other reasons. Before uninstalling the app or clearing its data, confirm that the information you need is included in the Android backup. WorldCalendar does not have an in-app bulk export/import feature.
 
+<a id="database-recovery"></a>
+
+## If the app cannot open your calendar data
+
+If the database is damaged, the app tries to preserve the original before creating a new database. If it cannot preserve the original, it stops and shows the status. Keep the app data and free up device storage if needed.
+
+If the message asks you to restart, tap **Close app**, then reopen WorldCalendar as usual from your home screen or app list. Whether events can be recovered or restored depends on the situation. Keep the app installed and avoid clearing its data while you check whether recovery is possible.
+
 <a id="10-section-4"></a>
 
 ## Read next

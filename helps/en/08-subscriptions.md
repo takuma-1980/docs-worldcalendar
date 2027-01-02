@@ -21,7 +21,9 @@ Register an iCal (ICS) URL to display events from a public calendar in WorldCale
 
 This initial fetch runs even when account integration is disabled. However, subsequent manual and automatic updates require account integration to be enabled. See [Update requirements](#ical-sync).
 
-The available preset is Japanese public holidays. To toggle Rokuyo, use “☑／☐” (the checkbox) for the Rokuyo display setting under <img class="button-icon" src="../../assets/icons/settings.svg" width="20" height="20" alt="Gear"> (Settings) > event management. If you enter a URL yourself, use a public HTTPS ICS URL. A `webcal://` URL is converted to HTTPS when saved. Duplicate URLs cannot be registered. For safety, URLs containing a username or password, localhost or `.local` hosts, and nonstandard ports are not supported.
+For Korean holidays, open event management, tap “+” under iCal subscriptions, and select Korean Holidays. This adds a public Google Calendar ICS feed. Changing the app language never adds it automatically. The first fetch requires a connection. Offline, only previously fetched data is available. There is no fallback to the old CSV. Coverage depends on the provider, year, and sync status. Check official announcements for dates that matter to you.
+
+To toggle Rokuyo, use “☑／☐” (the checkbox) for the Rokuyo display setting under <img class="button-icon" src="../../assets/icons/settings.svg" width="20" height="20" alt="Gear"> (Settings) > event management. If you enter a URL yourself, use a public HTTPS ICS URL. A `webcal://` URL is converted to HTTPS when saved. Duplicate URLs cannot be registered. For safety, URLs containing a username or password, localhost or `.local` hosts, and nonstandard ports are not supported.
 
 ### Check where to get the URL
 
